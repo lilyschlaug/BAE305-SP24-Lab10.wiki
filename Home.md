@@ -151,4 +151,4 @@ print(backwardslongline)
 ```
 
 # Conclusion
-
+To conclude, this lab used the print and input commands to gather instruction from the user about the file that needs to be used later in the code. Once the file name is input by the user, the open command opens the file for read only, so it is not modified in any way. The file should be closed, and then a new file should be created for any modified text. Finally, the poem in the file is modified to the new file to print the text in the reverse order. 
