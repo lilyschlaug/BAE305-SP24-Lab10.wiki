@@ -3,10 +3,10 @@
 # By: Lily Schlaug 
 
 # Introduction 
+For this lab, the first step required having a github account setup and forking a repository. I had already completed this step. However the instructions are included below. Then, the lab required utilizing an input command. This command allows the user to input a string of variables that will then provide information to the code. The input specifies a file to be read. This file contains the text that the assignment requires to be read, and then returned to the user backwards. At the conclusion of the code, the output should return the poem from the file in the reverse order. 
 
-# Code
-# Lab 1
-
+# Lab 1 Code 
+```
 ## Outline of Topics
 
 1. Setting up your own github page and forking a repo
@@ -148,6 +148,7 @@ print(anameforyourfunction(''))
 
 backwardslongline = anameforyourfunction(longline)
 print(backwardslongline)
+```
 
 # Conclusion
 
